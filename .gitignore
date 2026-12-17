@@ -1,0 +1,4 @@
+# scratch / test renders and helper scripts (not part of the released package)
+work/
+*.tmp
+node_modules/

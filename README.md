@@ -3,17 +3,24 @@
 Dark realistic 3D cinematic horror short · Vertical 9:16 · 30 seconds
 Series concept: six contestants locked in a pitch-dark industrial facility, hunted by realistic zombies. The only rule: **do not make a sound.**
 
-## Final video
+## Planned deliverables
 
-- `final/the-dead-zone-ep01-dont-make-a-sound.mp4` — 1080×1920, 9:16, burnt-in subtitles + title cards, stereo sound
-- `subtitles/episode-01.srt` — SDH subtitles (every spoken line)
-- `script/screenplay.md` — final polished screenplay + timing + voice direction
-- `script/original-script.md` — original brief (unchanged)
-- `prompts/` — character sheets, scene keyframes and video-generation prompts
-- `refs/` — character reference images, zombie design, environment
-- `keyframes/` — scene start frames
-- `clips/` — per-scene generated clips
-- `audio/` — music/sfx used in the edit (if any)
+- `final/the-dead-zone-ep01-dont-make-a-sound.mp4` — target: 1080×1920, 9:16, ~30 s, burnt-in subtitles + title cards, stereo sound
+- `subtitles/episode-01.srt` — SDH subtitles (every spoken line) ✅ uploaded
+- `script/screenplay.md` — final polished screenplay + timing + voice direction ✅ uploaded
+- `script/original-script.md` — original brief (unchanged) ✅ uploaded
+- `prompts/` — character sheets, scene keyframes and video-generation prompts ✅ uploaded
+- `refs/` — character reference images, zombie design, environment (to render)
+- `keyframes/` — scene start frames (to render)
+- `clips/` — per-scene generated clips (to render)
+- `audio/` — music/sfx/voice stems used in the edit (to render)
+
+## Production status — 17 Dec 2026
+
+- ✅ Script analysis, timed 30 s screenplay, character/voice bible, scene-by-scene image + video prompts, SDH subtitles — done and pushed.
+- ⛔ **AI media generation blocked on credentials.** OpenCode's `generate_image` / `generate_video` tools returned `Invalid credential` / `Missing API key`: the OpenCode media models (`opencode/muse-image-2.0`, `seedance-2.5`, `grok-imagine-video-1.5`, `veo-3.1`, …) are pay-as-you-go and are **not** covered by the OpenCode Go subscription or free tier; the workspace balance is empty and model access is disabled.
+- 🧪 A free test render on Hugging Face's public `Lightricks/ltx-video-distilled` ZeroGPU Space worked (see `work/test/ltx_test.mp4`), but the anonymous ZeroGPU daily runs quota is tiny (3 runs) and is now exhausted.
+- ▶️ **To finish the video**, connect any one of: a Pollinations AI API key (free starter credit via GitHub sign-in + quests), a Hugging Face token (free account), or any paid video-capable provider key (Meta Model API, Google Gemini/Veo, xAI, OpenCode credits). Then: keyframes → image-to-video clips → voices + SFX → edit + subtitles → final MP4.
 
 ## Cast & visual lock
 
